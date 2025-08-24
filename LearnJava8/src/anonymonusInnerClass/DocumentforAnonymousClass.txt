@@ -1,0 +1,8 @@
+Anonymous Inner classes:
+ Anonymous means Without any identity, nameless
+ 
+ 1.Anonymous Inner classes using concrete class
+ 2.Anonymous Inner classes using Abstract class
+ 3.Anonymous Inner classes using Interface
+ 4.nonymous Inner classes as method argument
+ 
